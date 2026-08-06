@@ -1,0 +1,12 @@
+[project]
+name = "mc-mall"
+version = "0.2.0"
+description = "Minecraft item trading marketplace for server communities"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "python-fasthtml>=0.12.0",
+]
+
+[project.scripts]
+mc-mall = "main:main"
